@@ -14,6 +14,8 @@ int main()
 	delete[] passArr;
 	delete[] statusArr;
 	delete[] useridArr;
+	delete[] saleArr;
+	delete[] fineArr;
 
 	if (isstoragecreated)
 	{
@@ -23,6 +25,12 @@ int main()
 		delete[] priceArr;
 		delete[] supplierCountArr;
 		delete[] supplierPriceArr;
+	}
+	if (isListCreated)
+	{
+		delete[] listProduct;
+		delete[] countProduct;
+		delete[] priceProduct;
 	}
 	return 0;
 }

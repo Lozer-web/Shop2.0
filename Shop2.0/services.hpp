@@ -11,7 +11,10 @@
 void Getline(std::wstring& str, wchar_t ch = L'\n');
 
 bool IsNumber(const std::wstring& str);
+
 bool IsNotSame(const std::wstring& str, std::wstring* nameArr, size_t arrSize);
+
+int IsNotSame(const int& id, size_t* idArr, size_t arrSize);
 
 
 __forceinline void Err()
@@ -59,4 +62,5 @@ void ArrDeleteByIndex(ArrType*& arr, size_t arrSize, size_t index)
 	std::swap(arr, temp);
 	delete[]temp;
 }
+
 #endif // !_SERVICES_HPP_

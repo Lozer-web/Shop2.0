@@ -2,6 +2,7 @@
 #define _AUTHORISE_HPP_
 #include "services.hpp"
 #include "storage.hpp"
+#include "selling.hpp"
 
 void Start();
 bool Login();
